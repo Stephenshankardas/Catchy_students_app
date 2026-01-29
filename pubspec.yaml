@@ -1,0 +1,28 @@
+name: catchy
+description: A new Flutter project.
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # 🔐 Supabase (auth, db, realtime, storage)
+  supabase_flutter: ^2.3.4
+
+  # 🖼 Image picker (camera + gallery)
+  image_picker: ^1.0.7
+
+  # 📄 Document picker (PDF, DOC, PPT, etc.)
+  file_picker: ^8.0.0
+
+  # 🌐 Open images / pdf / docs in external apps
+  url_launcher: ^6.2.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+    
+flutter:
+  uses-material-design: true
